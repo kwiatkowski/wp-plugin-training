@@ -1,6 +1,6 @@
 <?php
 /*
- * Plugin Name: running-calculator
+ * Plugin Name: _Running Calculator
  * Description: Zapewnia strukturę oraz funkcjonalności serwisu dla https://github.com/kwiatkowski/running-calculator-vue.
  * Author: Marcin Kwiatkowski
  * Author URI: https://kwiatkowski.co
